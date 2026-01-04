@@ -1,0 +1,87 @@
+/* Background styles */
+body {
+    background-image: linear-gradient(to bottom right, pink, purple);
+    font-size: large;
+    padding: 10px;
+}
+
+.btn-success1 {
+    background-image: linear-gradient(to bottom right, pink, purple);
+}
+.box {
+    border: 1px solid #787878;
+    border-radius: 10px;
+    padding: 10px;
+}
+.box1 {
+    border: 1px solid #787878;
+    background-color: rgb(243, 243, 243);
+    margin: 0.5rem;
+    border-radius: 10px;
+    height: 60vh;
+    padding: 20px;
+}
+
+.nav {
+    padding: 1rem;
+    color: white;
+    font-size: larger;
+    flex-wrap: wrap;
+}
+
+@media(max-width: 600px) {
+    .box1 {
+        width: 80vw;
+    }
+    .box
+    {
+        width: 60vw;
+    }
+}
+
+@media(min-width: 600px)and (max-width:768px) {
+    .box1 {
+        width: 80vw;
+    }
+    .box
+    {
+        width: 40vw;
+    }
+}
+
+@media(min-width: 768px)and (max-width:992px) {
+    .box1 {
+        width: 60vw;
+    }   
+    .box
+    {
+        width: 40vw;
+    }
+}
+
+@media(min-width: 992px)and (max-width:1200px) {
+    .box1 {
+        width: 60vw;
+    }
+    .box
+    {
+        width: 40vw;
+    }
+}
+
+@media(min-width:1200px) {
+    .box
+    {
+        width: 25vw;
+    }   
+    .box1 {
+        width: 50vw;
+    }
+}
+
+
+@media print {
+    .box{
+        background-color: blue;
+    }
+}

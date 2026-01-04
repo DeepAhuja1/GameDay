@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Currency Converter</title>
+    <link rel="stylesheet" href="utilities.css">
+    <link rel="stylesheet" href="currency.css">
+    <script src="currency.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="w-100 d-flex justify-content-center align-items-center h-80 body">
+     <!-- nav starts -->
+    <nav class="nav d-flex justify-content-center align-items-center">
+        <h1>
+            <i class="fa-sharp-duotone fa-thin fa-forward"></i>            
+            <span class="text-blue">Currency </span><span class="text-purple">Converter</span>
+        </h1>  
+    </nav>
+    <!-- nav ends -->
+
+        <div class="row parent d-flex justify-content-center align-items-center w-80 box1">
+            <form action="">
+                <label for="amount"><b>Amount</b></label>
+                <br>
+                <input class="box d-flex" type="number" id="number" required>
+                <br><br>
+                <div class="column">
+                    <label for="from"><b>Convert From</b></label>
+                    <select class="box d-flex" id="Country" required></select>
+                    <br>
+                </div><br>
+                <div class="column">
+                    <label for="to"><b>Convert To</b></label>
+                    <br>
+                    <select class="box d-flex" id="country" required></select>
+                </div>
+                <br><br>
+                <div class="box btn-success d-flex align-items-center justify-content-center" id="button"><b>Convert</b></div>
+                <br>
+                <h3 id="ans" class="d-flex align-items-center justify-content-center"></h3>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

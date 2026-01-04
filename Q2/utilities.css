@@ -1,0 +1,74 @@
+/* reset styles */
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* layout utilities starts */
+.d-flex {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.d-flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* layout utilities ends */
+
+/* button utilities starts */
+.btn {
+    text-decoration: none;
+    padding: 0.5rem;
+    border-radius: 50px
+
+}
+
+.btn-success {
+    background-color: #bd25ec;
+    color: white;
+    text-align: center;
+}
+/* button utilities ends */
+
+/* text utilities starts */
+.text-purple {
+    color: rgb(69, 41, 114);
+}
+.text-blue {
+    color: #980fe3;
+}
+.text-muted {
+    color: #6c757d;
+}
+/* text utilities ends */
+
+/* width height utilities starts */
+.w-100 {
+    width: 100vw;
+}
+.w-80 {
+    width: 10vw;
+}
+.h-80 {
+    height: 100vh;
+}
+/* width height utilities ends */
